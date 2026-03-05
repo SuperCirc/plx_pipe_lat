@@ -1,0 +1,43 @@
+# ---- Data files ----
+# *.csv
+# *.tsv
+# *.xlsx
+# *.xls
+# *.xlsm
+
+# ---- Presentations ----
+*.pptx
+*.ppt
+*.pdf
+
+# ---- Common exports ----
+#*.png
+*.jpg
+*.jpeg
+*.svg
+
+# ---- Archives ----
+*.zip
+*.7z
+*.tar
+*.gz
+
+# ---- Python junk ----
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# ---- OS/IDE ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# (Optional) ignore entire data/output folders if you have them
+# Post-installation survey/
+# 00_survey_data_4analysis/
+# data/
+# outputs/
+# 05_PDFs/
+# 04_plots/
